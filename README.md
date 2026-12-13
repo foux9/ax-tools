@@ -39,6 +39,7 @@ A curated list of data breach intelligence tools, OSINT platforms, and resources
 - [SpiderFoot](https://www.spiderfoot.net/) - Automated OSINT tool
 - [Hunchly](https://www.hunch.ly/) - Web investigation tool
 - [OSINT Framework](https://osintframework.com/) - Collection of OSINT tools
+- [UserSearch](https://usersearch.com/) - Username, email and phone research with integrated premium data sources in one platform. Some username checks need no account; full access requires an account and premium data is paid.
 
 ## Threat Intelligence Platforms
 
